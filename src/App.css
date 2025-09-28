@@ -1,22 +1,25 @@
-
-*{
+* {
   margin: 0px;
   padding: 0px;
   box-sizing: border-box;
   font-family: "Poppins", sans-serif;
 }
+body {
+  background-color: gray;
+  font-family: "Helvetica Neue";
+}
 
-.topheader{
+/* Top Header Section */
+.topheader {
   background-color: #262a35;
   color: white;
-
 }
 
-.Header_socialMedia a{
- color: white;
+.Header_socialMedia a {
+  color: white;
 }
 
-.cart-count{
+.cart-count {
   position: absolute;
   top: -10px;
   right: -5px;
@@ -28,13 +31,140 @@
 .logo {
   position: absolute;
   top: 0;
-  left: 50%;                 /* move to the middle */
+  left: 50%; /* move to the middle */
   transform: translateX(-50%); /* adjust back by half its width */
   width: 120px;
-  height: 120px;
-  background-color: red;
+  height: 115px;
+  background-color: #e9262d;
   border-radius: 0px 0px 50% 50%;
 }
-.logo-img{
+.logo-img {
   width: 100px;
+}
+
+/* Navigation Style */
+.nav-items {
+  font-weight: 600;
+  color: rgb(93, 91, 91);
+  padding: 10px 20px;
+  text-align: center;
+  cursor: pointer;
+}
+
+.nav-items:hover {
+  background-color: #e9262d;
+  color: white;
+}
+
+/* Product Category Section */
+.productCategoryCard {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  width: 120px;
+  padding: 0px 12px;
+}
+.productCategoryCard .productCategoryImage {
+  width: 100%;
+  transform: scale(1);
+  transition: all 0.3s ease-in;
+}
+.productCategoryCard .productCategoryImage:hover {
+  transform: scale(1.1);
+}
+
+.productCategoryCard .productCategoryImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.productCategoryTitle {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* About Brulon Section  */
+.about-section {
+  background-color: #f2f2f2;
+  padding: 30px 0px;
+  position: relative;
+  background-image: url(../images/home-banner/aboutus-bg.jpg);
+  background-size: cover;
+  background-position: center;
+  max-width: 100%;
+}
+
+.about-title {
+  font-size: 35px;
+  color: #e9262d;
+  font-weight: 500;
+  padding-left: 70px;
+  margin: 10px 0px;
+}
+
+.about-title span {
+  margin-left: 12px;
+  font-size: 35px;
+  color: #413f3f;
+  font-weight: 700;
+}
+.about-card-wrapper {
+  transform: skewX(-20deg); /* outer shape skewed */
+  border-radius: 10px;
+  overflow: hidden; /* keep clean edges */
+}
+
+.about-card {
+  background-color: #e9262d;
+  padding: 30px;
+  color: white;
+  /* transform: skewX(20deg);  */
+}
+
+.aboutCard-title {
+  font-size: 30px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  line-height: 1.14;
+  padding: 0px;
+  transform: skew(20deg, 0deg); /* ✅ Correct syntax */
+  margin-bottom: 8px;
+}
+
+.aboutCard-body {
+  font-size: 16px;
+  font-weight: 300;
+  padding: 15px 0px;
+  line-height: 26px;
+  letter-spacing: 2px;
+  transform: skew(20deg, 0deg);
+}
+
+.about-btn {
+  padding: 10px 10px 45px 10px;
+}
+
+.about-ReadMore {
+  padding: 12px 25px;
+  border-radius: 100px;
+  background-color: white;
+  font-size: 18px;
+  color: #e9262d;
+  border: 1px solid #e9262d;
+  transform: skew(20deg, 0deg); /* ✅ Correct syntax */
+  float: right;
+  font-weight: 500;
+}
+
+.stats-Container {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  padding-left: 20px;
+}
+.stats-items {
+  margin-left: 70px;
 }
